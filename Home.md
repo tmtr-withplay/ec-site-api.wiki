@@ -1,3 +1,4 @@
 - [全体アーキテクチャ](https://github.com/tmtr-withplay/ec-site-api/wiki/%E5%85%A8%E4%BD%93%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3)
 - [OSユーザー設計](https://github.com/tmtr-withplay/ec-site-api/wiki/OS-%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E8%A8%AD%E8%A8%88)
+- [DBユーザー設計](https://github.com/tmtr-withplay/ec-site-api/wiki/DB-%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E8%A8%AD%E8%A8%88)
 - [ブランチ戦略](https://github.com/tmtr-withplay/ec-site-api/wiki/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E6%88%A6%E7%95%A5)
