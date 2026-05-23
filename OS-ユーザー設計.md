@@ -8,6 +8,8 @@
 |deploy|SSH ログイン・デプロイ|GitHub Actions から SSH で接続するユーザー|-|
 
 ## OSユーザー構成図
+各OSユーザーの運用・関係図は以下の通り。
+
 ```mermaid
 flowchart LR
   %% ユーザー定義
