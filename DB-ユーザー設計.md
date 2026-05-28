@@ -14,19 +14,19 @@ DB上の各ユーザーの役割は以下の通り。
 ```mermaid
 flowchart LR
   Postgres[postgres<br/><DB 管理者>]
-  EcappUser[ecapp_user<br/><アプリ専用ユーザー>]
-  MigrationUser[migration_user<br/><マイグレーション用, 任意>]
+  EcappUser[ecapp_user<br/>]
+  MigrationUser[migration_user<br/>]
   App[Spring Boot アプリ]
   DB[(ecapp_db)]
   Schema[ecapp スキーマ]
 
   %% 関係
   Postgres -->|管理・作成権限| DB
-  Postgres -->|管理| MigrationUser
-  MigrationUser -->|CREATE/ALTER/DROP| Schema
-  EcappUser -->|SELECT/INSERT/UPDATE/DELETE| Schema
-  App -->|接続 <ecapp_user>| EcappUser
-  App -->|DB 接続| DB
+  DB -->|【アプリ】SELECT/INSERT/UPDATE/DELETE| Schema
+  DB -->|【マイグレーション】CREATE/ALTER/DROP| Schema
+  App -->|アプリ専用ユーザーを使用| EcappUser
+  EcappUser -->|DB 接続| DB 
+  MigrationUser -->|DB 接続| DB
 
   %% 補助説明ノード（見た目用）
   Note1[注意: アプリは postgres で接続しない]
