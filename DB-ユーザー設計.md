@@ -16,7 +16,7 @@ flowchart LR
   Postgres[postgres<br/><DB 管理者>]
   EcappUser[ecapp_user<br/>]
   MigrationUser[migration_user<br/>]
-  App[Spring Boot アプリ]
+  App[SpringBoot アプリ]
   DB[(ecapp_db)]
   Schema[ecapp スキーマ]
 
@@ -25,10 +25,10 @@ flowchart LR
   DB -->|【アプリ】SELECT/INSERT/UPDATE/DELETE| Schema
   DB -->|【マイグレーション】CREATE/ALTER/DROP| Schema
   App -->|アプリ専用ユーザーを使用| EcappUser
-  EcappUser -->|DB 接続| DB 
-  MigrationUser -->|DB 接続| DB
+  EcappUser -->|DB接続| DB 
+  MigrationUser -->|DB接続| DB
 
   %% 補助説明ノード（見た目用）
   Note1[注意: アプリは postgres で接続しない]
-  Note1 -.-> EcappUser
+  Note1 -.-> App
 ```
