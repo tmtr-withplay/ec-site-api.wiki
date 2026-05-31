@@ -14,8 +14,8 @@
 flowchart LR
   %% ユーザー定義
   Admin[初期ユーザー<br/>管理者, sudo]
-  Deploy[deploy<br/>デプロイ用, SSH可]
-  Ecapp[ecapp<br/>アプリ実行専用, SSH不可]
+  Deploy[deploy<br/>デプロイ用, SSH可, sudo]
+  Ecapp[ecapp<br/>アプリ実行専用, SSH不可, not sudo]
 
   %% 役割と操作の流れ
   Admin -->|サーバー管理・設定| ServerOps[サーバー設定 ／ パッケージ導入]
