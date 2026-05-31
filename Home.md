@@ -2,3 +2,4 @@
 - [OSユーザー設計](https://github.com/tmtr-withplay/ec-site-api/wiki/OS-%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E8%A8%AD%E8%A8%88)
 - [DBユーザー設計](https://github.com/tmtr-withplay/ec-site-api/wiki/DB-%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E8%A8%AD%E8%A8%88)
 - [ブランチ戦略](https://github.com/tmtr-withplay/ec-site-api/wiki/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E6%88%A6%E7%95%A5)
+- [パッケージ構成設計](https://github.com/tmtr-withplay/ec-site-api/wiki/%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E6%A7%8B%E6%88%90%E8%A8%AD%E8%A8%88)
