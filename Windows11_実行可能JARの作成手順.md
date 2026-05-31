@@ -33,5 +33,5 @@ target/ecapp-0.0.1-SNAPSHOT.jar
 ③のJARファイルの格納先ディレクトリをカレントディレクトリに変更したうえで、以下のようにコマンドを実行
 ```
 PS C:\Users\thech> cd C:\Users\thech\OneDrive\デスクトップ\Study\Git\ec-site-api\ecapp\ecapp\target
-java -jar ecapp-0.0.1-SNAPSHOT.jar
+PS C:\Users\thech> java -jar ecapp-0.0.1-SNAPSHOT.jar
 ```
