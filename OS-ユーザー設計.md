@@ -25,11 +25,12 @@ flowchart LR
   Admin -->|権限付与| Testrunner
 
   Deploy -->|SSHで接続| Server[Ubuntu Server]
-  Server-->|アーティファクト配置| DeployOps[配置: /srv/artifacts]
+  Server-->|アーティファクト配置| DeployOps[配置: /srv/ecapp/artifacts]
   DeployOps -->|配置 ＆ パーミッション変更| SetOwner1[配置: /srv/ecapp/prod]
   DeployOps -->|配置 ＆ パーミッション変更| SetOwner2[配置: /srv/ecapp/staging]
   DeployOps -->|配置 ＆ パーミッション変更| SetOwner3[配置: /srv/ecapp/test]
   Testrunner -->|テスト実行| SetOwner3[配置: /srv/ecapp/test]
+  Testrunner -->|最終調整実行| SetOwner2[配置: /srv/ecapp/staging]
 
   Server -->|systemd 起動要求| Systemd[systemd: ecapp.service]
   Systemd -->|本番アプリ実行ユーザー| Ecapp
