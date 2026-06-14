@@ -26,7 +26,7 @@ Maven ホームパス(H):  D:\maven
 ### ③IntelliJ IDEAにてJARファイルをビルド
 画面右上部から「Maven」⇒「Maven ゴールの実行」⇒「mvn package」を選択して実行すると、以下のようにJARファイルが生成
 ```
-target/ecapp-0.0.1-SNAPSHOT.jar
+target\ecapp-0.0.1-SNAPSHOT.jar
 ```
 
 ### ④ターミナルからのJARファイル実行
